@@ -1,0 +1,20 @@
+body {
+    background-image: url(map.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+#heading { 
+    font-size: 60px;
+}
+
+.clock {
+    border: 2px solid rgb(255, 179, 0);
+    display: inline-block;
+    margin: 60px;
+    padding-left: 25px;
+    padding-right: 25px;
+    font-size: 30px;
+}
